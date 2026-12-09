@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>10</LangVersion>
+    <Version>1.1.1</Version>
+    <Description>Adds the LGBT tag and genre to Emby movies and series with TMDB keyword 158718.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MediaBrowser.Server.Core" Version="4.9.1.90" PrivateAssets="all" />
+    <InternalsVisibleTo Include="EmbyPrism.Tests" />
+    <EmbeddedResource Include="Configuration/settings.html;Configuration/settings.js" />
+    <EmbeddedResource Include="EmbyPrism-thumb.png" />
+  </ItemGroup>
+</Project>
